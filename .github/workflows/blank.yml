@@ -22,6 +22,9 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      - name: Extract project
+        run: unzip -o DaftarAlMahal_Android_Project.zip -d .
+
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
